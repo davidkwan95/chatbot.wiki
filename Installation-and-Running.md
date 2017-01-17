@@ -5,5 +5,5 @@
 
 Note: the environment variables only work for local development. In case you want to deploy to server like heroku, make sure to check how to inject environment variables.
 
-## Running
+## Run
 1. node index.js
