@@ -6,6 +6,6 @@ This wiki will update about the plans of this project and what has been complete
 I will also update some design aspects and difficulties after it has been implemented.  
 For any comments and suggestions, feel free to contact me at davidkwan95@gmail.com
 
-Table of contents
-1. [Installation and Running](https://github.com/davidkwan95/chatbot/wiki/Installation-and-Running)
-2. Plan (to be updated)
+##  Table of contents  
+1. [Installation and Running](https://github.com/davidkwan95/chatbot/wiki/Installation-and-Running)  
+2. Features and Plans (to be updated)
